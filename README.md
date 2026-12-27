@@ -7,7 +7,7 @@ VoteSecure is an academic web-application prototype that demonstrates voter regi
 ## Project team
 
 - **Primary maintainer:** [Ganesh Narsing Irbatanwad](https://github.com/Ganesh8921)
-- **Contributor / co-developer:** Laxman Balu More
+- **Secondary developer:** Laxman Balu More
 
 The project was developed collaboratively. The maintainer designation describes responsibility for this repository; it does not imply sole authorship of the underlying collaborative work.
 
